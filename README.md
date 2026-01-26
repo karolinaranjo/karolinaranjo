@@ -1,20 +1,11 @@
 # Legal AI Researcher
 
-**PhD in Data Science | Data Scientist | Lawyer**
+## PhD in Data Science | Data Scientist | Lawyer
 
-I evaluate LLMs on legal reasoning tasks.
-
----
-
-### Research Interests
-
-- LLM Evaluation & Benchmarking
-- Experiment Design
-- Machine Learning
-- Data Mining
-- Natural Language Processing
-
----
+- I research on LLM evaluation for legal reasoning tasks
+- I'm currently learning AWS Cloud Practitioner & LangGraph
+- Ask me about Legal AI, LLMs, and Computational Law studies
+- Fun fact: I sing to Britney Spears out loud when I'm coding
 
 ### Technical Skills
 
@@ -32,10 +23,26 @@ I evaluate LLMs on legal reasoning tasks.
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
+### Research Interests
+
+- LLM Evaluation & Benchmarking
+- Experiment Design
+- Machine Learning
+- Data Mining
+- Natural Language Processing (NLP)
+
+---
+
+### Connect with Me
+
+Best way to reach me is via email. For specific inquiries, please include a tag in the subject line, e.g., [LegalAI-Inquiry] or [Research-Collab].
+
+[![Email](https://img.shields.io/badge/Email-karolinaranjo@virginia.edu-gray?style=flat&logo=maildotru&logoColor=white)](mailto:karolinaranjo@virginia.edu)
+
 ---
 
 ### Featured
 
 > *"A good data scientist sees ideas behind questions and finds valuable insights. Curiosity drives development."*
 
-Takeaways from [Women in Data Science Conference 2025](https://https://datascience.virginia.edu/news/your-perspective-your-superpower-takeaways-wids-2025)
+Main Takeaways from [Women in Data Science Conference 2025](https://https://datascience.virginia.edu/news/your-perspective-your-superpower-takeaways-wids-2025)
