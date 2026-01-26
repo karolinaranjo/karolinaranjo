@@ -4,8 +4,7 @@
 
 - I research on LLM evaluation for legal reasoning tasks
 - I'm currently learning AWS Cloud Practitioner & LangGraph
-- Ask me about Legal AI, LLMs, and Computational Law studies
-- Fun fact: I sing to Britney Spears out loud when I'm coding
+- Ask me about Legal AI, LLMs, and Computational Legal studies
 
 ### Technical Skills
 
