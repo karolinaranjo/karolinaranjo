@@ -1,47 +1,28 @@
-# Legal AI Researcher
+# Hi, I'm Karolina
 
-## PhD in Data Science | Data Scientist | Lawyer
+**Legal AI Researcher | PhD in Data Science | Lawyer**
 
-- I research on LLM evaluation for legal reasoning tasks
-- Background in law and policy
-- I'm currently learning AWS Cloud Practitioner & LangGraph
-- Ask me about Legal NLP, LLMs, and Computational Legal studies
-- **Fun fact:** I've hiked to Everest Base Camp and the Annapurna range in Nepal ⛰️
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![HuggingFace](https://img.shields.io/badge/HuggingFace-000000?style=flat-square&logo=huggingface&logoColor=FFD21E) ![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) ![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-### Technical Skills
+> Deep in LLM evaluation research on legal reasoning — building benchmarks and tools that test where models succeed and fail on legal tasks. After 5+ years practicing law, I transitioned to AI to make legal reasoning computable.
 
-**Languages & Frameworks**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-000000?style=flat-square&logo=huggingface&logoColor=FFD21E)
-![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+## Research Interests
 
-**Infrastructure & Tools**  
-![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+LLM Evaluation · Benchmarking · Experiment Design · Natural Language Processing · Computational Law · Machine Learning
 
-### Research Interests
+## What I'm Building Toward
 
-- LLM Evaluation & Benchmarking
-- Experiment Design
-- Machine Learning
-- Data Mining
-- Natural Language Processing (NLP)
+- **AWS Cloud Practitioner** - Scaling legal AI experiments to cloud infrastructure
+- **LangGraph** - Agentic workflows for legal reasoning pipelines
 
----
-
-### Connect with Me
-
-Best way to reach me is via email. For specific inquiries, please include a tag in the subject line, e.g., [LegalAI-Inquiry] or [Research-Collab].
+## Connect
 
 [![Email](https://img.shields.io/badge/Email-karolinaranjo@virginia.edu-gray?style=flat&logo=maildotru&logoColor=white)](mailto:karolinaranjo@virginia.edu)
 
+For specific inquiries, include a tag in the subject line, e.g., `[LegalAI-Inquiry]` or `[Research-Collab]`.
+
 ---
 
-### Featured
+### Fun Fact
 
-> *"A good data scientist sees ideas behind questions and finds valuable insights. Curiosity drives development."*
-
-Main Takeaways from [Women in Data Science Conference 2025](https://https://datascience.virginia.edu/news/your-perspective-your-superpower-takeaways-wids-2025)
+> ⛰️ 🧗‍♀️ I've hiked to Everest Base Camp and the Annapurna range in Nepal.
